@@ -6,7 +6,6 @@ Welcome to the 109- wiki!
 學號末兩碼| 41
 教師 | 柯志亨
 學校科系 | [金門大學資訊工程系](https://www.nqu.edu.tw/educsie/index.php)
-課程內容| https://gitlab.com/ccc109/w
 我的筆記| [筆記](Home)
 第一章-網路初探 | [第一章-網路初探](第一章-網路初探)
 第二章-基本通訊概念  | [第二章-基本通訊概念](第二章-基本通訊概念)
