@@ -11,7 +11,21 @@ IP位置需要向ICAA申請才能拿到 <br>
    * 而定址方法又分2種
       * hierarchial(階層式) adressing: 分類找(more manageable)
       * flat(平坦式) adressing: 直接找
-* Routing: 找到最佳路徑!路由器會和路由器交換訊息，出現路由表，知道整個網路的狀況。Routing有分成靜態和動態。
-靜態(Static): 需要人工設點，但比較省成本
-動態(Dynamic): 動態路由協定(RIP、OSPF)的好處就是其中一條路徑斷掉可以改其他條
-路由演算法: Dijkstra's algorithm(找最短路徑)
+
+* A、B、C、D、E類地址
+
+## Adress
+* 網路遮罩(network mask)
+
+* 網路位置(network adress)
+
+* 廣播位置(boardcast adress)
+
+* 主機位置(host ip)
+
+## 網路切割與合併
+* subnetting(子網路切割)
+
+* Supernetting(超網化)
+
+
