@@ -1,7 +1,7 @@
-## IPv4
+## IPv4 <br>
 
-IP位置需要向ICAA申請才能拿到
-**需要IP, Network mask(網路遮罩), Default Gateway(Router; 預設路由器), DNS(8.8.8.8||8.8.4.4...)以上4種條件，才可以連上網路**
+IP位置需要向ICAA申請才能拿到 <br>
+**需要IP, Network mask(網路遮罩), Default Gateway(Router; 預設路由器), DNS(8.8.8.8||8.8.4.4...)以上4種條件，才可以連上網路** <br>
 
 * hierarchial(階層式) adressing: 分類找(more manageable)
 * flat(平坦式) adressing: 直接找
