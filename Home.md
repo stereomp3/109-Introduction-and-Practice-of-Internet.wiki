@@ -4,7 +4,7 @@ Welcome to the 109- wiki!
 學期 | 109 學年度下學期
 學生|魏仲彥
 學號末兩碼| 41
-教師 | 柯志亨
+教師 | [柯志亨](http://csie.nqu.edu.tw/smallko/index.html)
 學校科系 | [金門大學資訊工程系](https://www.nqu.edu.tw/educsie/index.php)
 我的筆記| 筆記詳細內容可以點下方連結或右方欄位喔!
 -> | [第一章-網路初探](第一章-網路初探)
