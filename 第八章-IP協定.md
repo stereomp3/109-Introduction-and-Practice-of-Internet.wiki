@@ -56,5 +56,5 @@ e.g: <br>
 `192.168.10.0/24, 192.168.13.0/24 cannot combine` <br>
    3. The first network adress should be dividable by number of combined network(第一個網域要可以被總共要合併的數目整除)
 e.g: <br>
-`192.168.10.0/24, 192.168.11.0/24 can combine(10%2==0)` <br>
-`192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine(10%4!=0)` <br>
+`192.168.10.0/24, 192.168.11.0/24 can combine (10%2 == 0)` <br>
+`192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine (10%4 != 0)` <br>
