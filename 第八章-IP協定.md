@@ -35,9 +35,9 @@ host ip: 192.168. 10.01100010(這是100)
     AND)-------------------------------
          192.168. 10.01000000 -> 192.168.10.64 #
 
-                  |   network(26個1)  | host |
-network adress:   |192.168.00001010.01|000000| = 192.168.10. 64 #
-boardcast adress: |192.168.00001010.01|111111| = 192.168.10.127 #
+                  |   network(26bits) | host(6bits)|
+network adress:   |192.168.00001010.01|000000      | = 192.168.10. 64 #
+boardcast adress: |192.168.00001010.01|111111      | = 192.168.10.127 #
 
 host ip range: 2^6(host)-2 = 62 host #
                            = 192.168.10.65~192.168.10.126 #
@@ -46,11 +46,11 @@ host ip range: 2^6(host)-2 = 62 host #
 * subnetting(子網路切割): divide the network into smaller network size
    * RULE
    1. divide into 2, 4, 8, 16... sub-network(只能切成2^n子網域 ; n∈Z+) <br>
-   * 192.168.100/24 if we divide the network into 2 subnetwork
+   * 192.168.10.0/24 if we divide the network into 2 subnetwork
 ```
-|  network(24個1)|  | host  |
-|192.168.00001010|.0|xxxxxxx| -> subnet1
-|192.168.00001010|.1|xxxxxxx| -> subnet2
+| network(24bits)|  | host(7bits)|
+|192.168.00001010|.0|xxxxxxx     | -> subnet1
+|192.168.00001010|.1|xxxxxxx     | -> subnet2
 
 network mask: 11111111.11111111.11111111.1000000 -> 255.255.255.128 #
                       subnet1                      subnet2
@@ -63,7 +63,7 @@ host IP range(126): 192.168.10.1~192.168.10.126  192.168.10.129~192.168.10.254
 <img src="https://github.com/stereomp3/109-Introduction-and-Practice-of-Internet/blob/main/picture/subnetting4.jpg"> <br>
 
 
-* Supernetting(超網化): combine two network into big network (當需要host: 500時用2個ClassC(254*2)組合，才不會浪費)
+* Supernetting(超網化): combine two network into bigger network (當需要host: 500時用2個ClassC(254*2)組合，才不會浪費)
    * RULE
    1. combine 2, 4, 8, 16... network(只能合併2^n個網域 ; n∈Z+)
    2. continuous(網域必須連續) 
@@ -74,18 +74,25 @@ e.g: <br>
 e.g: <br>
 `192.168.10.0/24, 192.168.11.0/24 can combine (10%2 == 0)` <br>
 `192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine (10%4 != 0)` <br>
-   * 以192.168.100/24(/24代表是網路遮罩; 24個1)舉例
+   * 192.168.10.0/24 & 192.168.11.0/24 are combined into a bigger network
 ```
-network mask: 11111111.11111111.11111111.11000000 -> 255.255.255.192 #
-host ip: 192.168. 10.01100010(這是100)
-         255.255.255.11000000(這是192)
+|network(23bits)|host(9bits)|
+|192.168.0000101|0.00000000 |
+|192.168.0000101|1.01111111 |
+
+這個合併網域其實就等於192.168.10.0/23
+所以就回到了一開始的求法
+
+network mask: 11111111.11111111.11111110.00000000 -> 255.255.254.0 #
+host ip: 192.168.0000101|0 ( 10).0001010 (10)
+         255.255.1111111|0 (254).00000000 (0)
     AND)-------------------------------
-         192.168. 10.01000000 -> 192.168.10.64 #
+         192.168.10.00000000 -> 192.168.10.0 #
 
-                  |   network(26個1)  | host |
-network adress:   |192.168.00001010.01|000000| = 192.168.10. 64 #
-boardcast adress: |192.168.00001010.01|111111| = 192.168.10.127 #
+                  |network(23bits)|host(9bits)|
+network adress:   |192.168.0000101|0.00000000 | = 192.168.10.0 #
+boardcast adress: |192.168.0000101|1.11111111 | = 192.168.11.255 #                 
 
-host ip range: 2^6(host)-2 = 62 host #
-                           = 192.168.10.65~192.168.10.126 #
+host ip range: 2^9(host)-2 = 510 host #
+                           = 192.168.10.1~192.168.11.254 #
 ```
