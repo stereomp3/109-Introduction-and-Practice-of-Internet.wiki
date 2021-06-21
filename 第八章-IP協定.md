@@ -52,7 +52,7 @@ host ip range: 2^6(host)-2 = 62 host #
    * RULE
    1. combine 2, 4, 8, 16... network(只能合併2^n個網域 ; n∈Z+)
    1. continuous(網域必須連續) 
-e.g: 
-`192.168.10.0/24, 192.168.11.0/24 can combine`
-`192.168.10.0/24, 192.168.13.0/24 cannot combine`
+e.g: <br>
+`192.168.10.0/24, 192.168.11.0/24 can combine` <br>
+`192.168.10.0/24, 192.168.13.0/24 cannot combine` <br>
    1.
