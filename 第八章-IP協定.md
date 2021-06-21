@@ -58,7 +58,7 @@ network adress:     192.168.10.0 0000000 (0)     192.168.10.1 0000000 (128)
 boardcast adress:   192.168.10.0 1111111 (127)   192.168.10.1 1111111 (255) 
 host IP range(126): 192.168.10.1~192.168.10.126  192.168.10.129~192.168.10.254
 ```
-
+   *
       * 速算法: 設要切的等分為x，把網路分成x分(256/x)，網域位置從0開始，之後就接在上一個廣播位置的後面一位，廣播位置就是網域位置+(256/x-1)
 <img src="https://github.com/stereomp3/109-Introduction-and-Practice-of-Internet/blob/main/picture/subnetting4.jpg"> <br>
 
