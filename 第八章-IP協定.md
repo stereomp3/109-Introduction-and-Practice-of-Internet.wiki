@@ -28,7 +28,7 @@ IP位置需要向ICANN(Internet Corporation for Assigned Names and Numbers; 網�
 * 主機位置(host ip): 原本網域經過network mask後的位置
 * host ip range: 從網域位置+1到廣播位置-1
    * 以192.168.100/26(/26代表是網路遮罩; 26個1)舉例
-`
+```
 network mask: 11111111.11111111.11111111.11000000 -> 255.255.255.192 #
 host ip: 192.168. 10.01100010(這是100)
          255.255.255.11000000(這是192)
@@ -41,7 +41,7 @@ boardcast adress: |192.168.00001010.01|111111| = 192.168.10.127 #
 
 host ip range: 2^6(host)-2 = 62 host #
                            = 192.168.10.65~192.168.10.126 #
-`
+```
 ## 網路切割與合併
 * subnetting(子網路切割): divide the network into smaller network size
    * RULE
@@ -54,4 +54,4 @@ host ip range: 2^6(host)-2 = 62 host #
 e.g: <br>
 `192.168.10.0/24, 192.168.11.0/24 can combine` <br>
 `192.168.10.0/24, 192.168.13.0/24 cannot combine` <br>
-   1.
+   1. 
