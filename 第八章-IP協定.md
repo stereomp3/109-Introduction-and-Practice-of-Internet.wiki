@@ -50,7 +50,7 @@ host ip range: 2^6(host)-2 = 62 host #
 ## 網路切割與合併
 * subnetting(子網路切割): divide the network into smaller network size
    * RULE
-   1. divide into 2, 4, 8, 16... sub-network(只能切成2^n子網域 ; n∈Z+) <br>
+   1. divide into 2, 4, 8, 16... sub-network(只能切成2^n子網域 ; n∈Z+) <br> <br>
    * 192.168.10.0/24 if we divide the network into 2 subnetwork
 ```
 | network(24bits)|  | host(7bits)|
@@ -78,7 +78,7 @@ e.g: <br>
    3. The first network adress should be dividable by number of combined network(第一個網域要可以被總共要合併的數目整除)
 e.g: <br>
 `192.168.10.0/24, 192.168.11.0/24 can combine (10%2 == 0)` <br>
-`192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine (10%4 != 0)` <br>
+`192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine (10%4 != 0)` <br> <br>
    * 192.168.10.0/24 & 192.168.11.0/24 are combined into a bigger network
 ```
 |network(23bits)|host(9bits)|
