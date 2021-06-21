@@ -27,10 +27,10 @@ IP位置需要向ICANN(Internet Corporation for Assigned Names and Numbers; 網�
 * 廣播位置(boardcast adress): 對某網域所有節點(node)執行廣播運用的位置，將主機(host)位元值全設為0
 * 主機位置(host ip): 從網域位置+1到廣播位置-1
    * 以192.168.100/26(/26代表是網路遮罩; 26個1)舉例
-```
+   ```
 123123
 
-```
+   ```
 
 ## 網路切割與合併
 * subnetting(子網路切割)
