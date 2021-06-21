@@ -25,12 +25,17 @@ IP位置需要向ICANN(Internet Corporation for Assigned Names and Numbers; 網�
 * 網路遮罩(network mask): 將網路位元設為1，主機位元設為0，由左(network; 1)至右(host; 0)，不會出現1、0交錯
 * 網域位置(network adress): 進行網域(Network Domain)辨識用的，將主機(host)位元值全設為0
 * 廣播位置(boardcast adress): 對某網域所有節點(node)執行廣播運用的位置，將主機(host)位元值全設為0
-* 主機位置(host ip): 從網域位置+1到廣播位置-1
+* 主機位置(host ip): 原本網域經過network mask後的位置
+* host ip range: 從網域位置+1到廣播位置-1
    * 以192.168.100/26(/26代表是網路遮罩; 26個1)舉例
-   ```
-123123
+```
+network mask: 11111111.11111111.11111111.11000000 -> 255.255.255.192
+host ip: 192.168. 10.01100010(這是100)
+         255.255.255.11000000(這是192)
+        -----------------------------
 
-   ```
+
+```
 
 ## 網路切割與合併
 * subnetting(子網路切割)
