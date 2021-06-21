@@ -50,8 +50,11 @@ host ip range: 2^6(host)-2 = 62 host #
 * Supernetting(超網化): combine two network into big network (當需要host: 500時用2個ClassC(254*2)組合，才不會浪費)
    * RULE
    1. combine 2, 4, 8, 16... network(只能合併2^n個網域 ; n∈Z+)
-   1. continuous(網域必須連續) 
+   2. continuous(網域必須連續) 
 e.g: <br>
 `192.168.10.0/24, 192.168.11.0/24 can combine` <br>
 `192.168.10.0/24, 192.168.13.0/24 cannot combine` <br>
-   1. 
+   3. The first network adress should be dividable by number of combined network(第一個網域要可以被總共要合併的數目整除)
+e.g: <br>
+`192.168.10.0/24, 192.168.11.0/24 can combine` <br>
+`192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine` <br>
