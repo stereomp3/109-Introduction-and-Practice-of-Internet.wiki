@@ -25,7 +25,7 @@ IP位置需要向ICANN(Internet Corporation for Assigned Names and Numbers; 網�
 * 網路遮罩(network mask): 將網路位元設為1，主機位元設為0，由左(network; 1)至右(host; 0)，不會出現1、0交錯
 * 網域位置(network adress): 進行網域(Network Domain)辨識用的，將主機(host)位元值全設為0
 * 廣播位置(boardcast adress): 對某網域所有節點(node)執行廣播運用的位置，將主機(host)位元值全設為0
-* 主機位置(host ip): 原本網域經過network mask後的位置
+* 主機位置(host ip): 原本網域經過network mask後的位置 (=network adress)
 * host ip range: 從網域位置+1到廣播位置-1
    * 以192.168.100/26(/26代表是網路遮罩; 26個1)舉例
 ```
@@ -45,7 +45,22 @@ host ip range: 2^6(host)-2 = 62 host #
 ## 網路切割與合併
 * subnetting(子網路切割): divide the network into smaller network size
    * RULE
-   1. divide into 2, 4, 8, 16... sub-network(只能切成2^n子網域 ; n∈Z+)
+   1. divide into 2, 4, 8, 16... sub-network(只能切成2^n子網域 ; n∈Z+) <br>
+   * 192.168.100/24 if we divide the network into 2 subnetwork
+```
+|  network(24個1)|  | host  |
+|192.168.00001010|.0|xxxxxxx| -> subnet1
+|192.168.00001010|.1|xxxxxxx| -> subnet2
+
+network mask: 11111111.11111111.11111111.1000000 -> 255.255.255.128 #
+                      subnet1                      subnet2
+network adress:     192.168.10.0 0000000 (0)     192.168.10.1 0000000 (128)
+boardcast adress:   192.168.10.0 1111111 (127)   192.168.10.1 1111111 (255) 
+host IP range(126): 192.168.10.1~192.168.10.126  192.168.10.129~192.168.10.254
+```
+   * 速算法: 設要切的等分為x，把網路分成x分(256/x)，網域位置從0開始，之後就接在上一個廣播位置的後面一位，廣播位置就是網域位置+(256/x-1)
+<img src="https://github.com/stereomp3/109-Introduction-and-Practice-of-Internet/blob/main/picture/subnetting4.jpg"> <br>
+
 
 * Supernetting(超網化): combine two network into big network (當需要host: 500時用2個ClassC(254*2)組合，才不會浪費)
    * RULE
@@ -58,3 +73,18 @@ e.g: <br>
 e.g: <br>
 `192.168.10.0/24, 192.168.11.0/24 can combine (10%2 == 0)` <br>
 `192.168.10.0/24, 192.168.11.0/24, 192.168.12.0/24, 192.168.13.0/24 cannot combine (10%4 != 0)` <br>
+   * 以192.168.100/24(/24代表是網路遮罩; 24個1)舉例
+```
+network mask: 11111111.11111111.11111111.11000000 -> 255.255.255.192 #
+host ip: 192.168. 10.01100010(這是100)
+         255.255.255.11000000(這是192)
+    AND)-------------------------------
+         192.168. 10.01000000 -> 192.168.10.64 #
+
+                  |   network(26個1)  | host |
+network adress:   |192.168.00001010.01|000000| = 192.168.10. 64 #
+boardcast adress: |192.168.00001010.01|111111| = 192.168.10.127 #
+
+host ip range: 2^6(host)-2 = 62 host #
+                           = 192.168.10.65~192.168.10.126 #
+```
