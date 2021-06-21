@@ -22,13 +22,15 @@ IP位置需要向ICANN(Internet Corporation for Assigned Names and Numbers; 網�
    * E類地址: E類一共有2^28 Reserved bit (保留位元)，保留未來實驗用。
 
 ## Adress
-* 網路遮罩(network mask): 
-
+* 網路遮罩(network mask): 將網路位元設為1，主機位元設為0，由左(network; 1)至右(host; 0)，不會出現1、0交錯
 * 網域位置(network adress): 進行網域(Network Domain)辨識用的，將主機(host)位元值全設為0
-
 * 廣播位置(boardcast adress): 對某網域所有節點(node)執行廣播運用的位置，將主機(host)位元值全設為0
+* 主機位置(host ip): 從網域位置+1到廣播位置-1
+   * 以192.168.100/26(/26代表是網路遮罩; 26個1)舉例
+```
+123123
 
-* 主機位置(host ip)
+```
 
 ## 網路切割與合併
 * subnetting(子網路切割)
