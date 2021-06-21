@@ -12,7 +12,7 @@ IP位置需要向ICANN(Internet Corporation for Assigned Names and Numbers; 網�
       * hierarchial(階層式) adressing: 分類找(more manageable)
       * flat(平坦式) adressing: 直接找
 
-* A、B、C、D、E類地址
+* IPv4地址有5類: A、B、C、D、E類地址
 <img src="https://github.com/stereomp3/109-Introduction-and-Practice-of-Internet/blob/main/picture/ABCDE%E5%9C%B0%E5%9D%80.png" alt="error"> <br>
    * A類地址: A類一共有2^7 network(網路位元)，一個ClassA底下有2^24**-2(network adress& boardcast adress)**個IP(主機位元)可用
    * B類地址: B類一共有2^14 network，一個ClassB底下有2^16**-2**個IP可用
