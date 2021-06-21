@@ -96,3 +96,13 @@ boardcast adress: |192.168.0000101|1.11111111 | = 192.168.11.255 #
 host ip range: 2^9(host)-2 = 510 host #
                            = 192.168.10.1~192.168.11.254 #
 ```
+
+## 補充
+* 判斷目的端和來源端是否在同一個區域網路，如果不是，就要用router傳送
+`A: 192.168.1.1/24  -> 192.168.1.0`
+`B: 192.168.1.10/24 -> 192.168.1.0`
+`C: 192.168.2.10/24 -> 192.168.2.0`
+   * A -> B sent directly(sent data throught network)
+   * A -> C sent data via router
+   * 以下是傳送情形:
+<img src="https://github.com/stereomp3/109-Introduction-and-Practice-of-Internet/blob/main/picture/sent_data.png"> <br>
