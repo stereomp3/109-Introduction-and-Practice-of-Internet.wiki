@@ -45,8 +45,9 @@ host ip range: 2^6(host)-2 = 62 host #
 
 ## 網路切割與合併
 * subnetting(子網路切割): divide the network into smaller network size
-
+   * RULE
 
 * Supernetting(超網化): combine two network into big network (當需要host: 500時用2個ClassC(254*2)組合，才不會浪費)
-
+   * RULE
+   1. 11
 
