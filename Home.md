@@ -16,6 +16,3 @@
 第八章-IP協定  | [網路分類、網路遮罩、網路分割和合併算法](第八章-IP協定)
 
 
-Input.GetAxis("Vertical")  |  讓物件z軸改變 預設鍵: (W、S)、(ArrowUp、ArrowDown)
--------------------- | -------------------------------------------
-Input.GetAxis("Horizontal") | 讓物件x軸改變 預設鍵: (A、D)、(ArrowLeft、ArrowRight)
